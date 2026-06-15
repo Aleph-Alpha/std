@@ -8,6 +8,6 @@ on:
 
 jobs:
   renovate:
-    uses: Aleph-Alpha/shared-workflows/.github/workflows/renovate.yaml@v0
+    uses: Aleph-Alpha/shared-workflows/.github/workflows/renovate.yaml@2c968d61750cbc5192addc8e58a7715c3b2c8085  # v1.2.3
     secrets: inherit
 
